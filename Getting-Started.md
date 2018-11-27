@@ -1,7 +1,7 @@
 In this course we will answer some questions about programming, what is programming and how to become a programmer.
 We will also take some essential conceptual and technical topics. Also after knowing all the basic of the programming, you will start to code using Javascript (a programming language).
 
-## Content:
+#### Content:
 * Introduction
     * What is programming
     * How program works?
